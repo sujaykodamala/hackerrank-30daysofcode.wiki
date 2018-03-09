@@ -1,4 +1,4 @@
-class Solution {
+`class Solution {
     static void Main(String[] args) {
         String inputString = "Welcome to 30 days of code"; 
         
@@ -9,3 +9,4 @@ class Solution {
         Console.WriteLine(inputString);
     }
 }
+`
